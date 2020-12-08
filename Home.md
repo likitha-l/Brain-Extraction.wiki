@@ -1,0 +1,1 @@
+![](https://github.com/likitha-l/Brain-Extraction/blob/main/images/input.PNG)
